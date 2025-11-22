@@ -1,6 +1,6 @@
 NAME = violence
 SRC = main.cpp HumanA.cpp HumanB.cpp Weapon.cpp
-OBJ = $(SRC: %.cpp=%.o)
+OBJ = $(SRC:%.cpp=%.o)
 CC = c++
 FLAGS = -Wall -Wextra -Werror -std=c++98 -pedantic
 RM = rm -f
@@ -8,7 +8,7 @@ RM = rm -f
 %.o: %.cpp
 	$(CC) $(FLAGS) -c $^ -o $@
 
-$(NAME): all
+all: $(NAME)
 
 $(NAME): $(OBJ)
 	$(CC) $(FLAGS) $^ -o $@

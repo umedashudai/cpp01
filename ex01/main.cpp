@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 13:30:13 by shuu              #+#    #+#             */
-/*   Updated: 2025/11/13 15:11:27 by shuu             ###   ########.fr       */
+/*   Updated: 2025/11/22 20:35:16 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,9 +18,10 @@ int main(void) {
 
     Zombie *horde;
 
-    horde = zombieHorde(30, "umeda");
-
-    for (int i = 0; i < 30; i++)
+    horde = zombieHorde(10, "umeda");
+    if (!horde)
+        return 1;
+    for (int i = 0; i < 10; i++)
         horde[i].announce();
     delete [] horde;
     return 0;

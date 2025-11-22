@@ -1,6 +1,7 @@
 NAME = harl
 SRC = main.cpp Harl.cpp
-OBJ = $(SRC:%.cpp:%.o)
+OBJ = $(SRC:%.cpp=%.o)
+FLAGS = -Wall -Wextra -Werror -std=c++98 -pedantic
 CC = c++
 RM = rm -f
 
@@ -10,7 +11,7 @@ RM = rm -f
 all: $(NAME)
 
 $(NAME): $(OBJ)
-	$(CC) $(FLAGS) -c $^ -o $@
+	$(CC) $(FLAGS) $^ -o $@
 
 clean: 
 	$(RM) $(OBJ)

@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   Weapon .hpp                                        :+:      :+:    :+:   */
+/*   Weapon.hpp                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 22:31:06 by shuu              #+#    #+#             */
-/*   Updated: 2025/11/13 23:07:44 by shuu             ###   ########.fr       */
+/*   Updated: 2025/11/22 19:34:05 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ class Weapon {
         Weapon(std::string type);
         ~Weapon(void);
         void setType(std::string);
-        std::string& Weapon::getType(void);
+        const std::string& getType(void) const;
 };
 
 #endif

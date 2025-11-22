@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Zombie.hpp                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 13:02:42 by shuu              #+#    #+#             */
-/*   Updated: 2025/11/13 13:58:50 by shuu             ###   ########.fr       */
+/*   Updated: 2025/11/22 19:46:21 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,13 +15,14 @@
 
 #include <string>
 #include <iostream>
+#include <new>
 
 class Zombie {
 
     private:
         std::string _name;
     public:
-        Zombie(std::string);
+        Zombie(std::string name);
         ~Zombie(void);
         void announce(void);
 };
