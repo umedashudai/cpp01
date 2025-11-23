@@ -6,7 +6,7 @@
 /*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 18:10:56 by shuu              #+#    #+#             */
-/*   Updated: 2025/11/22 15:35:22 by sumedai          ###   ########.fr       */
+/*   Updated: 2025/11/23 17:04:27 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,7 @@ int main(int ac, char **av) {
     infile.open(av[1]);
     if (infile.fail()) {
 
-        std::cout << "Error: " << av[1] << ":" << \
+        std::cerr << "Error: " << av[1] << ":" << \
         " no such file or directory" << std::endl;
 		return 1;
     }

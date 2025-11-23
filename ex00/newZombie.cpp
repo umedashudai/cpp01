@@ -6,7 +6,7 @@
 /*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 13:19:56 by shuu              #+#    #+#             */
-/*   Updated: 2025/11/23 11:30:59 by sumedai          ###   ########.fr       */
+/*   Updated: 2025/11/23 16:38:17 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,9 +18,9 @@ Zombie* newZombie(std::string name) {
 
     try {
         obj = new Zombie(name);
-    } catch(std::bad_alloc& ex) {
-        std::cout << "Memory allocation failed" << std::endl;
-        obj = NULL;
+        return obj;
+    } catch(std::bad_alloc& e) {
+        std::cerr << e.what() << std::endl;
+        return NULL;
     }
-    return obj;
 }
